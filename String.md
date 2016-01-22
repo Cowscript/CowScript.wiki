@@ -8,7 +8,7 @@ If you use " you can use \ in the follow char after
 * n
 * r
 * t
-* /
+* \
 * "
 
 But in the ' you can only use \'
